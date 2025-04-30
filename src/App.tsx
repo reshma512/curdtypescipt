@@ -16,7 +16,7 @@ path:'/',
 element:<MainScreen/>,
 },
 {
-  path:'/homenew1',
+  path:'/homenew12',
   element:<HomeScreen/>,
   }
 ])
